@@ -1,0 +1,6 @@
+{
+  "name": "Taivina Mikeka",
+  "description": "Landing page ya kujiunga moja kwa moja na Channel ya WhatsApp ya Taivina Mikeka, pamoja na sehemu ya kuweka na kushiriki link yako.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
